@@ -97,6 +97,17 @@ papers:
   #   citation: |
   #      https://doi.org/
 
+  - title: "What We Don't C: Manifold Disentanglement for Structured Discovery"
+    year: 2026
+    preprint: 10.48550/arXiv.2511.09433
+    authors: Brian Rogers, Micah Bowles, Chris J. Lintott, Steve Croft, Oliver N. F. King and James Kostas Ray 
+    journal: arXiv
+    abstract: |
+      Accessing information in learned representations is critical for annotation, discovery, and data filtering in disciplines where high-dimensional datasets are common. We introduce What We Don't C, a novel approach based on latent flow matching that disentangles latent subspaces by explicitly removing information included in conditional guidance, resulting in meaningful residual representations. This allows factors of variation which have not already been captured in conditioning to become more readily available. We show how guidance in the flow path necessarily represses the information from the guiding, conditioning variables. Our results highlight this approach as a simple yet powerful mechanism for analyzing, controlling, and repurposing latent representations, providing a pathway toward using generative models to explore what we don't capture, consider, or catalog.
+    citation: |
+      Brian Rogers, Micah Bowles, Chris J. Lintott, Steve Croft, Oliver N. F. King and James Kostas Ray. What We Don't C: Manifold Disentanglement for Structured Discovery. arXiv 2026. doi: 10.48550/arXiv.2511.09433. 
+
+
   - title: From Voxels to Viruses. Using Deep Learning and Crowdsourcing to Understand a Virus Factory
     year: 2024
     doi: 10.5334/cstp.739
